@@ -13,8 +13,9 @@
 | EV-005 | Reporte | Validación de ORVIX 1.0: 16 CTest + 20 pytest, ejecutable portátil. | Sprint 4 | docs/es/release-1.0.md | Equipo ORVIX |
 | EV-006 | Reporte (JSON) | Benchmark de los cuatro modos. | RF-016, RF-019 · RNF-002 | docs/es/evidence/benchmark-win-x64.json | Equipo ORVIX |
 | EV-007 | Log CI | Ejecuciones de GitHub Actions por push y PR. | RNF-005/006 | https://github.com/Jeamlake/orvix/actions | GitHub Actions |
-| EV-009 | Prueba funcional | Webcam USB en Windows x64, 1280 × 720 NV12. Se cambió de filtro con el mismo PID, se guardaron 6 muestras e integrity_check devolvió ok. | S5 | [Informe final](Documentacion_ORVIX_1.0.docx) | Equipo ORVIX |
 | EV-008 | Diseño | Informe, exposición y mockups del Avance 2. | Sprint 3 | https://github.com/Jeamlake/orvix/tree/8e88e67/entregables/Avance2_ORVIX_2026-10-11 | Equipo ORVIX |
+| EV-009 | Prueba funcional | Webcam USB en Windows x64, 1280 × 720 NV12. Se cambió de filtro con el mismo PID, se guardaron 6 muestras e integrity_check devolvió ok. | S5 | [Informe final](Documentacion_ORVIX_1.0.docx) | Equipo ORVIX |
+| EV-010 | Benchmark de cierre | Fuente sintética de 1280 × 720 a 30 FPS, con 180 fotogramas solicitados por modo. Se midieron entre 29,98 y 30,10 FPS de procesamiento. | S5 · RNF-001 y RNF-002 | [Resultados en JSON](../evidence/benchmark-win-x64-cierre.json) | Equipo ORVIX |
 
 ## 12.2 Resultados finales
 

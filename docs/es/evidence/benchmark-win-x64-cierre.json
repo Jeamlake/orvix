@@ -1,0 +1,59 @@
+{
+  "orvix": "1.0.0",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "source": "synthetic NV12 1280x720 30 FPS",
+  "frames_per_run": 180,
+  "modes": [
+    {
+      "frames": "177",
+      "first_to_last": "180",
+      "skipped": "0",
+      "producer_overwrites": "2",
+      "buffer_utilization": "0.0%",
+      "viewer_fps": "29.98",
+      "mode": "raw",
+      "capture_fps": "30.00",
+      "mean_processing_ms": "1.142",
+      "detections": "0"
+    },
+    {
+      "frames": "177",
+      "first_to_last": "180",
+      "skipped": "0",
+      "producer_overwrites": "1",
+      "buffer_utilization": "0.0%",
+      "viewer_fps": "29.98",
+      "mode": "gray",
+      "capture_fps": "30.00",
+      "mean_processing_ms": "1.857",
+      "detections": "0"
+    },
+    {
+      "frames": "177",
+      "first_to_last": "180",
+      "skipped": "0",
+      "producer_overwrites": "2",
+      "buffer_utilization": "0.0%",
+      "viewer_fps": "29.98",
+      "mode": "edges",
+      "capture_fps": "30.00",
+      "mean_processing_ms": "4.541",
+      "detections": "0"
+    },
+    {
+      "frames": "177",
+      "first_to_last": "180",
+      "skipped": "0",
+      "producer_overwrites": "1",
+      "buffer_utilization": "0.0%",
+      "viewer_fps": "30.10",
+      "mode": "motion",
+      "capture_fps": "30.00",
+      "mean_processing_ms": "3.816",
+      "detections": "6"
+    }
+  ]
+}
