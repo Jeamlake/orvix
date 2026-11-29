@@ -2,6 +2,8 @@
 
 [English](README.md) | [Español](../es/README.md)
 
+- [Source and documentation map](../README.md)
+- [Academic closure · report and presentation guide (Spanish)](../es/entrega-final.md)
 - [Final delivery · ORVIX 1.0](release-1.0.md)
 - [Project documentation (course deliverable, Spanish)](project/README.md)
 - [Architecture](architecture/overview.md)

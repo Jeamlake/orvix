@@ -10,7 +10,7 @@
 | Versión | Motor incluido en Python 3.11/3.13 · esquema PRAGMA user_version = 1 |
 | Instancia / servicio | Archivo local telemetry.sqlite3 en la carpeta de datos de la app (Windows: %LOCALAPPDATA%/ORVIX/ORVIX) |
 | Ambientes | DEV (bases temporales en pruebas pytest) / QA (CI) / PRD (equipo del operador) |
-| Owner / DBA | **[COMPLETAR: Nombre]** |
+| Mantenimiento del esquema | Equipo ORVIX. El operador accede por la aplicación. |
 | Método de conexión | sqlite3.connect(path, timeout=0.1) desde orvix/metrics/history.py; consultas parametrizadas; escritura fuera del hilo de la UI. |
 | Backups y retención | Sin backup automático: copia manual del archivo. Sin purga automática; el historial muestra las últimas 100 sesiones y los gráficos hasta 600 muestras. |
 | Cifrado | En tránsito: no aplica (sin red). En reposo: sin cifrar; no contiene imágenes, datos personales ni credenciales. |

@@ -35,7 +35,8 @@ Video procesado     ORVIX Insight
 ## Plano de datos
 
 Los frames, que son cargas de gran tamaño, se transportan mediante memoria
-compartida. El Bridge implementa un anillo de tres slots con seqlock por slot.
+compartida. El Bridge usa un anillo configurable de tres slots por defecto,
+con un contador de generación por slot.
 Capture publica sin esperar a Vision; Vision copia solamente un frame estable,
 confirma la secuencia consumida y transforma el payload con NumPy según su
 formato y stride.
@@ -56,9 +57,23 @@ ContinuousFrameCapture -> SharedMemoryPublisher
 
 ## Plano de control
 
-Los comandos pequeños futuros pueden incluir `START`, `STOP`,
-`SET_RESOLUTION`, `SET_FPS` y `GET_STATUS`. El mecanismo exacto se definirá en
-una entrega posterior.
+[El controlador Qt](../../../src/orvix/ui/capture_controller.py) inicia el
+ejecutable C++ mediante `QProcess`. Usa `devices` para enumerar y `bridge`
+para iniciar con el nombre de la región IPC, el perfil, los slots y la fuente.
+Los argumentos se pasan como una lista. Qt recibe la salida diagnóstica y las
+señales de estado del proceso.
+
+Al detener, Python solicita la parada mediante la bandera del protocolo.
+Si el proceso no responde, Qt termina únicamente su proceso hijo tras el plazo
+de espera. Los ajustes de captura se usan al iniciar otra sesión. El filtro
+de visión cambia en Python durante la sesión activa.
+
+## Persistencia local
+
+[Historial](../../../src/orvix/metrics/history.py) usa `sqlite3` y claves
+foráneas. Una fuente tiene varias sesiones, y cada sesión puede tener muestras
+y eventos. [Uso y rutas de datos](../release-1.0.md#historial-y-recuperación)
+describe la ubicación en disco.
 
 ## Plataformas compatibles
 

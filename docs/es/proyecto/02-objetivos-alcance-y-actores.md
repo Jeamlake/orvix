@@ -19,16 +19,12 @@ Desarrollar una aplicación modular de escritorio que capture video mediante API
 
 ## 2.3 Lista de roles y responsables
 
-| Rol | Responsabilidad | Titular | Suplente / apoyo |
-|---|---|---|---|
-| Sponsor | Aprueba y desbloquea decisiones. | Docente del curso: **[COMPLETAR: Nombre]** | — |
-| Product Owner | Prioriza y acepta entregables. | **[COMPLETAR: Nombre]** | **[COMPLETAR: Nombre]** |
-| Owner técnico | Define arquitectura y estándares. | **[COMPLETAR: Nombre]** | **[COMPLETAR: Nombre]** |
-| Líder / PM / Scrum Master | Planifica y hace seguimiento. | **[COMPLETAR: Nombre]** | **[COMPLETAR: Nombre]** |
-| Desarrollador | Construye, documenta y prueba. | Andre Alexander Alvarado Lira · Jose Eduardo Alvarado Mejia · Javier Gomez Correa | Revisión cruzada por Pull Request |
-| QA | Ejecuta pruebas y registra evidencias. | **[COMPLETAR: Nombre]** | CI GitHub Actions (pruebas automáticas) |
-| DBA / Datos | Valida modelo, accesos y rendimiento. | **[COMPLETAR: Nombre]** | Equipo de desarrollo |
-| Operaciones | Despliega, monitorea y soporta. | **[COMPLETAR: Nombre]** | Equipo de desarrollo |
+| Rol | Responsabilidad | Participante |
+| --- | --- | --- |
+| Evaluador | Revisa la entrega, la evidencia y la sustentación. | Bryan Luis Solano Condor |
+| Operador | Elige la fuente, controla la captura y consulta resultados. | Usuario de ORVIX |
+| Equipo de desarrollo | Implementa, documenta y valida la solución. | Andre Alexander Alvarado Lira, Javier Gomez Correa y José Eduardo Alvarado Mejía |
+| Validación automatizada | Ejecuta las comprobaciones de C++ y Python. | GitHub Actions |
 
 ---
 
