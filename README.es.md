@@ -10,7 +10,9 @@ de sesiones, ajustes y diagnóstico.
 En la distribución para Windows x64, extrae la carpeta completa
 `Aplicacion-Windows-x64` y ejecuta `ORVIX.exe`. Puedes empezar con
 **Demo sintética**. Para compilar, reproducir el benchmark o empaquetar
-el proyecto, consulta la [guía de ORVIX 1.0](docs/es/release-1.0.md).
+el proyecto, consulta la [guía de ORVIX 1.0](docs/es/release-1.0.md). La documentación completa del
+proyecto (caso, requisitos, diseño, sprints, pruebas y cierre) está en
+[docs/es/proyecto](docs/es/proyecto/README.md).
 
 El [informe, la presentación y el ZIP del Avance 2](https://github.com/Jeamlake/orvix/tree/8e88e67e717c72a161c509cb90a50161f63f7f48/entregables/Avance2_ORVIX_2026-10-11) y
 [sus fuentes y mockups](https://github.com/Jeamlake/orvix/tree/8e88e67e717c72a161c509cb90a50161f63f7f48/docs/es/academic/avance-02) siguen disponibles en la revisión

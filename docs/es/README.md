@@ -3,6 +3,7 @@
 [English](../en/README.md) | [Español](README.md)
 
 - [Entrega final · ORVIX 1.0](release-1.0.md)
+- [Documentación del proyecto (caso, análisis, diseño, sprints, pruebas y cierre)](proyecto/README.md)
 - [Arquitectura](architecture/overview.md)
 - [Compatibilidad de plataformas](platform/compatibility.md)
 - [Requisitos de software](requirements/software-requirements.md)
