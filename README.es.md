@@ -17,7 +17,7 @@ proyecto (caso, requisitos, diseño, sprints, pruebas y cierre) está en
 El [informe, la presentación y el ZIP del Avance 2](https://github.com/Jeamlake/orvix/tree/8e88e67e717c72a161c509cb90a50161f63f7f48/entregables/Avance2_ORVIX_2026-10-11) y
 [sus fuentes y mockups](https://github.com/Jeamlake/orvix/tree/8e88e67e717c72a161c509cb90a50161f63f7f48/docs/es/academic/avance-02) siguen disponibles en la revisión
 académica. El motor vigente está en [src/native/](src/native/) y la aplicación de
-escritorio en [src/python/src/orvix/](src/python/src/orvix/).
+escritorio en [src/orvix/](src/orvix/).
 
 [English](README.md) | [Español](README.es.md)
 
@@ -26,6 +26,11 @@ escritorio en [src/python/src/orvix/](src/python/src/orvix/).
 ORVIX es una plataforma modular de ingesta de video en tiempo real y visión por
 computadora desarrollada para el curso **Programación de Interfaces y
 Dispositivos Periféricos**.
+
+## Dónde está cada cosa
+
+Consulta el [mapa del repositorio](docs/README.md) para localizar el código,
+las pruebas y la documentación vigente desde un solo índice.
 
 ## Problema
 

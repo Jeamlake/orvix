@@ -2,6 +2,8 @@
 
 [English](../en/README.md) | [Español](README.md)
 
+- [Mapa del código y de la documentación](../README.md)
+- [Cierre académico · informe y guía del PPT](entrega-final.md)
 - [Entrega final · ORVIX 1.0](release-1.0.md)
 - [Documentación del proyecto (caso, análisis, diseño, sprints, pruebas y cierre)](proyecto/README.md)
 - [Arquitectura](architecture/overview.md)

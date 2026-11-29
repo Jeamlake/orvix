@@ -57,13 +57,13 @@ dev = [
 
 # Delimita las opciones de tool.setuptools.
 [tool.setuptools]
-# Relaciona el paquete Python con su carpeta de código con {"" = "src/python/src"}.
-package-dir = {"" = "src/python/src"}
+# Relaciona el paquete Python con su carpeta de código con {"" = "src"}.
+package-dir = {"" = "src"}
 
 # Delimita las opciones de tool.setuptools.packages.find.
 [tool.setuptools.packages.find]
-# Indica dónde buscar los paquetes Python con ["src/python/src"].
-where = ["src/python/src"]
+# Indica dónde buscar los paquetes Python con ["src"].
+where = ["src"]
 
 # Delimita las opciones de tool.setuptools.package-data.
 [tool.setuptools.package-data]
@@ -72,8 +72,8 @@ where = ["src/python/src"]
 
 # Delimita las opciones de tool.pytest.ini_options.
 [tool.pytest.ini_options]
-# Selecciona las rutas de pruebas de pytest con ["src/python/tests"].
-testpaths = ["src/python/tests"]
+# Selecciona las rutas de pruebas de pytest con ["tests/python"].
+testpaths = ["tests/python"]
 # Indica las opciones predeterminadas de pytest con "-ra -m 'not integration'".
 addopts = "-ra -m 'not integration'"
 # Declara los marcadores de la suite con [.

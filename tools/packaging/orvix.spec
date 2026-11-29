@@ -9,12 +9,12 @@ licenses = list((root / "tools/packaging/licenses").glob("*.txt"))
 a = Analysis(
     # Ejecuta [str(root / "tools/scripts/desktop_entry.py")],.
     [str(root / "tools/scripts/desktop_entry.py")],
-    # Indica pathex con valor [str(root / "src/python/src")].
-    pathex=[str(root / "src/python/src")],
+    # Indica pathex con valor [str(root / "src")].
+    pathex=[str(root / "src")],
     # Indica binaries con valor [(str(root / "build/native/Release/orvix-capture.exe"), "native")].
     binaries=[(str(root / "build/native/Release/orvix-capture.exe"), "native")],
-    # Indica datas con valor [(str(root / "src/python/src/orvix/ui/assets"), "orvix/ui/assets").
-    datas=[(str(root / "src/python/src/orvix/ui/assets"), "orvix/ui/assets"),
+    # Indica datas con valor [(str(root / "src/orvix/ui/assets"), "orvix/ui/assets").
+    datas=[(str(root / "src/orvix/ui/assets"), "orvix/ui/assets"),
            # Ejecuta (str(root / "out/desktop-package/licenses"), "licenses/Packages"),.
            (str(root / "out/desktop-package/licenses"), "licenses/Packages"),
            # Ejecuta (str(root / "LICENSE"), "licenses/ORVIX"),.

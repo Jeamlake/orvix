@@ -23,8 +23,8 @@ output = root / "out/desktop-package"
 output.mkdir(parents=True, exist_ok=True)
 # Obtiene app con QApplication([]).
 app = QApplication([])
-# Obtiene icon con QIcon(str(root / 'src/python/src/orvix/ui/assets/orvix.svg')).
-icon = QIcon(str(root / "src/python/src/orvix/ui/assets/orvix.svg"))
+# Obtiene icon con QIcon(str(root / 'src/orvix/ui/assets/orvix.svg')).
+icon = QIcon(str(root / "src/orvix/ui/assets/orvix.svg"))
 # Verifica que se cumpla icon.pixmap(QSize(256, 256)).save(str(output / 'orvix.ico'), 'ICO').
 assert icon.pixmap(QSize(256, 256)).save(str(output / "orvix.ico"), "ICO")
 # Establece python_license a partir de Path(sys.base_prefix) / 'LICENSE.txt'.

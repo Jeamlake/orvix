@@ -29,8 +29,8 @@ def _executable(root: Path) -> Path:
 @pytest.mark.integration
 # Comprueba synthetic native producer reaches python consumer en la suite de pruebas.
 def test_synthetic_native_producer_reaches_python_consumer():
-    # Establece root a partir de Path(__file__).resolve().parents[4].
-    root = Path(__file__).resolve().parents[4]
+    # Establece root a partir de Path(__file__).resolve().parents[3].
+    root = Path(__file__).resolve().parents[3]
     # Obtiene executable con _executable(root).
     executable = _executable(root)
     # Entra en esta rama si not executable.exists().
@@ -118,8 +118,8 @@ def test_continuous_bridge_stops_only_on_explicit_owner_request():
     # Importa SharedMemoryReader desde orvix.ipc.
     from orvix.ipc import SharedMemoryReader
 
-    # Establece root a partir de Path(__file__).resolve().parents[4].
-    root = Path(__file__).resolve().parents[4]
+    # Establece root a partir de Path(__file__).resolve().parents[3].
+    root = Path(__file__).resolve().parents[3]
     # Establece name a partir de 'orvix-stop-' + uuid.uuid4().hex[:16].
     name = "orvix-stop-" + uuid.uuid4().hex[:16]
     # Obtiene producer con subprocess.Popen([str(_executable(root)), 'bridge', '--synthetic', '…
