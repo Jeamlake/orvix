@@ -27,14 +27,14 @@
 
 | ID | Pendiente | Riesgo | Acción futura | Owner | Sprint objetivo |
 |---|---|---|---|---|---|
-| DT-001 | No existen tags Git de versiones (0.2.0, 0.2.1, 1.0.0). | Baja | Crear tags y GitHub Releases sobre los merges de cada versión. | **[COMPLETAR: Nombre]** | Post-entrega |
-| DT-002 | La validación de 1.0 usó video sintético; la última prueba con webcam física es de 0.2.1. | Media | Repetir prueba física con 1.0 y registrar FPS y detecciones. | **[COMPLETAR: Nombre]** | Post-entrega |
-| DT-003 | El ejecutable Windows no tiene firma digital. | Media | Firmar el instalador o documentar la advertencia de SmartScreen. | **[COMPLETAR: Nombre]** | Futuro |
-| DT-004 | Sin escaneo automático de secretos en CI. | Baja | Añadir gitleaks o activar GitHub secret scanning. | **[COMPLETAR: Nombre]** | Post-entrega |
-| DT-005 | SRS en versión 0.2 sin criterios de aceptación de la Entrega 3. | Baja | Actualizar software-requirements.md a 1.0 con CA3. | **[COMPLETAR: Nombre]** | Post-entrega |
-| DT-006 | Rama codex/sqlite-db-slide-12 sin fusionar y obsoleta. | Baja | Renombrar o eliminar la rama; conservar el diagrama .drawio si se necesita. | **[COMPLETAR: Nombre]** | Post-entrega |
-| DT-007 | Detector de movimiento sensible a cambios de iluminación. | Media | Evaluar sustracción de fondo (MOG2) o umbral adaptativo. | **[COMPLETAR: Nombre]** | Futuro |
-| DT-008 | Exportación CSV de métricas y backup/purga del historial no implementados. | Baja | Añadir exportación CSV y opción de limpieza del historial. | **[COMPLETAR: Nombre]** | Futuro |
+| DT-001 | No existen tags Git de versiones (0.2.0, 0.2.1, 1.0.0). | Baja | Crear tags y GitHub Releases sobre los merges de cada versión. | Equipo ORVIX | Post-entrega |
+| DT-002 | ORVIX 1.0 se probó con una webcam USB en el equipo de desarrollo. Falta el ensayo en la estación del aula. | Media | Ensayar con la webcam y el entorno de la sustentación. | Equipo ORVIX | Post-entrega |
+| DT-003 | El ejecutable Windows no tiene firma digital. | Media | Firmar el instalador o documentar la advertencia de SmartScreen. | Equipo ORVIX | Futuro |
+| DT-004 | Sin escaneo automático de secretos en CI. | Baja | Añadir gitleaks o activar GitHub secret scanning. | Equipo ORVIX | Post-entrega |
+| DT-005 | SRS en versión 0.2 sin criterios de aceptación de la Entrega 3. | Baja | Actualizar software-requirements.md a 1.0 con CA3. | Equipo ORVIX | Post-entrega |
+| DT-006 | Rama codex/sqlite-db-slide-12 sin fusionar y obsoleta. | Baja | Renombrar o eliminar la rama; conservar el diagrama .drawio si se necesita. | Equipo ORVIX | Post-entrega |
+| DT-007 | Detector de movimiento sensible a cambios de iluminación. | Media | Evaluar sustracción de fondo (MOG2) o umbral adaptativo. | Equipo ORVIX | Futuro |
+| DT-008 | Exportación CSV de métricas y backup/purga del historial no implementados. | Baja | Añadir exportación CSV y opción de limpieza del historial. | Equipo ORVIX | Futuro |
 
 ---
 

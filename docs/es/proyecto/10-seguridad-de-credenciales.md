@@ -33,7 +33,7 @@
 | Control | Herramienta / método usado | Resultado | Evidencia |
 |---|---|---|---|
 | Revisión de repositorio | Búsqueda de patrones api_key, secret, password, token en todo el árbol | Sin hallazgos | Revisión del 29/11/2026 |
-| Escaneo de secretos | **[COMPLETAR: Pendiente: gitleaks o GitHub secret scanning]** | No ejecutado | DT-004 |
+| Escaneo de secretos | Escaneo automático documentado como deuda técnica | No ejecutado | DT-004 |
 | Revisión de logs | Lectura de logs/orvix-capture.log y eventos diagnostic_event | Sin credenciales ni imágenes | rf-026-structured-logging.md |
 | Validación de permisos | Permiso de cámara del SO; en macOS descripción de privacidad (Info.plist) | Solo acceso a cámara local | src/native/macos/Info.plist |
 

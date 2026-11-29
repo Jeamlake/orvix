@@ -11,16 +11,16 @@
 | Repositorio | orvix |
 | URL | https://github.com/Jeamlake/orvix.git |
 | Visibilidad | Público |
-| Owner del repositorio | Jeamlake (**[COMPLETAR: nombre del integrante titular de la cuenta]**) |
+| Owner del repositorio | Cuenta de GitHub Jeamlake |
 | Política de respaldo | Copias distribuidas en los clones de cada integrante; ramas y PRs en GitHub; ZIP de código fuente generado con tools/scripts/package-source.ps1 en cada entrega. |
 
 ## 9.2 Estrategia de ramas
 
 | Rama / patrón | Uso | Regla de protección |
 |---|---|---|
-| main | Código estable; base de las entregas. | Integración solo por Pull Request (PRs #2–#25) con CI obligatorio. **[COMPLETAR: Confirmar regla de protección en Settings › Branches]** |
+| main | Código estable; base de las entregas. | El equipo usa pull requests y comprueba el CI antes de integrar. GitHub notificó que la rama carecía de protección al revisar el PR #27. |
 | develop | No se utiliza: las ramas feature/* se integran directamente en main. | — |
-| feature/* | Nueva funcionalidad (p. ej. feature/orvix-1.0.0). | CI se ejecuta en cada push a feature/**; nombre obligatorio (CONTRIBUTING.es.md). |
+| feature/* | Nueva funcionalidad (p. ej. feature/orvix-1.0.0). | CI se ejecuta al publicar en feature/** y al abrir un PR hacia main. |
 | hotfix/* · docs/* | hotfix/* no se ha necesitado; docs/* para documentación (PRs #24, #25). | Revisión por PR y CI. |
 
 ## 9.3 Control de cambios

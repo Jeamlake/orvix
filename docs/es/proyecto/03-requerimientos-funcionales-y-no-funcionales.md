@@ -38,15 +38,19 @@
 
 | ID | Categoría | Requerimiento medible | Métrica / umbral | Validación |
 |---|---|---|---|---|
-| RNF-001 | Seguridad | Los frames son efímeros: no se escriben imágenes ni video a disco; SQLite guarda solo métricas y texto diagnóstico. | 0 archivos de imagen/video generados por sesión. | Revisión del esquema (history.py) y pruebas de persistencia. |
-| RNF-002 | Rendimiento | Objetivo 1280×720 a 30 FPS con el consumidor cerca del ritmo del productor. | ≥ 27 FPS de consumidor en todos los modos; proceso medio < 10 ms. | benchmark.py: RAW 30,05 · Grises 29,25 · Bordes 27,42 · Mov. 29,99 FPS. |
-| RNF-003 | Disponibilidad | Un fallo del consumidor no detiene Capture; la parada del motor es acotada. | Reconexión sin reiniciar el motor; Detener nunca espera indefinidamente. | test_desktop.py (fallo de consumidor, caída del motor, parada). |
-| RNF-004 | Usabilidad | Operación completa sin terminal: buscar, iniciar, cambiar modo, detener e historial. | Cambio de modo sin reinicio (mismo PID); estados con texto. | test_desktop.py y guía de demostración. |
-| RNF-005 | Mantenibilidad | Módulos Capture, Bridge, Vision e Insight separados; CI en cada push y PR. | 16 pruebas CTest + 20 pytest aprobadas. | GitHub Actions (ci.yml) y release-1.0.md. |
-| RNF-006 | Compatibilidad | Backends nativos para Windows, Linux y macOS; paquete portátil Windows x64. | CI verde en windows-latest, ubuntu-latest y macos-latest. | cross-platform-native-validation.md. |
-| RNF-007 | Observabilidad | Eventos y fallos registrados con código y contexto. | Todo fallo esperado produce código de diagnóstico estable. | logger_tests.cpp; capture-diagnostics.md. |
-| RNF-008 | Interoperabilidad | Protocolo IPC versionado entre C++ y Python. | Versión no compatible rechazada (magic ORVX, versión 1). | test_ipc_protocol.py; ipc-v1.md. |
-| RNF-009 | Reproducibilidad | Compilación y pruebas desde un checkout limpio con la documentación. | setup + build + test sin pasos manuales extra. | tools/scripts/*.ps1\|.sh; environment-validation.md. |
+| RNF-001 | Rendimiento | Perfil inicial de 1280 × 720 a 30 FPS. | La resolución y el ritmo efectivos de la webcam dependen de la negociación y del hardware. | [Benchmark sintético](../evidence/benchmark-win-x64.json) y punto 12. |
+| RNF-002 | Latencia | Canal de video sin archivos temporales. | Decodificación y filtro medidos por modalidad. | [Resultados de ORVIX 1.0](../release-1.0.md). |
+| RNF-003 | Copias | Reducir copias entre el anillo y NumPy. | El lector copia un slot estable y comprueba su generación. | [Protocolo ORVX v1](../protocol/ipc-v1.md). |
+| RNF-004 | Modularidad | Separar captura, puente, visión e historial. | Cada componente tiene una responsabilidad y una ruta identificable. | [Arquitectura](05-arquitectura-del-proyecto.md). |
+| RNF-005 | Observabilidad | Registrar eventos y fallos con contexto. | El log y el panel muestran los diagnósticos. | [Diagnósticos de captura](../observability/capture-diagnostics.md). |
+| RNF-006 | Reproducibilidad | Compilar y probar desde un checkout limpio. | Scripts de preparación, compilación y validación. | [Scripts](../../../tools/scripts/). |
+| RNF-007 | Mantenibilidad | Mantener límites claros entre módulos. | C++ adquiere, Python procesa y Qt coordina la sesión. | [Mapa del código](../../README.md). |
+| RNF-008 | Pruebas | Probar sin depender de una webcam. | La fuente sintética recorre el puente y permite comprobar el historial. | [Pruebas de Python](../../../tests/python/). |
+| RNF-009 | Integración continua | Ejecutar CI para los pushes configurados y los PR hacia main. | Resultados en GitHub Actions. | [Flujo de CI](../../../.github/workflows/ci.yml). |
+| RNF-010 | Privacidad | Mantener los fotogramas en memoria. | SQLite guarda métricas y diagnóstico. | [Esquema y rutas](06-base-de-datos-y-relacion-de-tablas.md). |
+| RNF-011 | Robustez | Controlar fallos esperados. | Los tests cubren cancelación, caída del motor y recuperación de la vista. | [Pruebas de escritorio](../../../tests/python/test_desktop.py). |
+| RNF-012 | Compatibilidad IPC | Versionar el formato del anillo. | El lector verifica la cabecera y la versión. | [Especificación IPC](../protocol/ipc-v1.md). |
+| RNF-013 | Portabilidad | Compilar el motor nativo en Windows, Linux y macOS. | Matriz de compilación y pruebas nativas en CI. | [Compatibilidad de plataformas](../platform/compatibility.md). |
 
 ## 3.3 Trazabilidad mínima
 
@@ -79,9 +83,10 @@
 | RF-025 | S2 | synthetic_frame_reader.cpp | #21 | synthetic_frame_reader_tests · test_bridge_process.py | delivery-02/README.md |
 | RF-026 | S1 | observability/logger.cpp | #14 · 4c8bf1b | logger_tests | delivery-01/rf-026-structured-logging.md |
 | RF-027 | S1 | platform_factory.cpp · v4l2_*.cpp · av_foundation_*.mm | #17 · 4e37418 | platform_factory_tests (CI 3 SO) | cross-platform-native-validation.md |
-| RNF-001 | S4 | orvix/metrics/history.py | #23 | Revisión de esquema | release-1.0.md |
+| RNF-001 | S4 | src/orvix/ui/capture_controller.py | #23 | Perfil solicitado y formato negociado | release-1.0.md |
 | RNF-002 | S4 | tools/scripts/benchmark.py | #23 | benchmark.py | benchmark-win-x64.json |
-| RNF-005/006 | S1–S4 | .github/workflows/ci.yml | #17 · #21 | CI GitHub Actions | cross-platform-native-validation.md |
+| RNF-006/009/013 | S1–S5 | .github/workflows/ci.yml | #17 · #21 · #27 | CI GitHub Actions | cross-platform-native-validation.md |
+| RNF-010 | S4 | src/orvix/metrics/history.py | #23 | Revisión de esquema | release-1.0.md |
 
 ---
 

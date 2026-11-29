@@ -4,8 +4,6 @@
 
 ## 4.1 Diagrama de flujo actual (AS-IS)
 
-*Guía de llenado: Inserte el flujo actual e identifique inicio, responsables, decisiones, demoras, errores y salida.*
-
 ![Figura 1. Flujo AS-IS: prototipo con cv2.VideoCapture y puntos de dolor](assets/flujo-as-is.png)
 
 *Figura 1. Flujo AS-IS: prototipo con cv2.VideoCapture y puntos de dolor*
@@ -15,8 +13,6 @@
 Inicio: el script Python abre la cámara. Captura, filtro y presentación ocurren en el mismo ciclo, sin responsables separados ni decisiones explícitas. Puntos de dolor: formato y driver ocultos, demoras de un filtro lento que retrasan la lectura, errores sin diagnóstico y ninguna salida persistente (no hay métricas ni historial).
 
 ## 4.2 Diagrama de flujo propuesto (TO-BE)
-
-*Guía de llenado: Muestre automatizaciones, validaciones, aprobaciones, excepciones y registros de auditoría.*
 
 ![Figura 2. Flujo TO-BE de ORVIX 1.0 con excepciones controladas](assets/flujo-to-be.png)
 
@@ -34,7 +30,7 @@ Excepciones: cámara inválida o desconectada (diagnóstico y nueva búsqueda), 
 |---|---|---|---|---|
 | MK-01 | Captura en vivo | Video, selección de fuente/resolución/modo, controles de sesión y métricas. | Aprobado · implementado en 1.0 | Avance 2 (commit 8e88e67) · docs/es/academic/avance-02/assets/mockup-captura.png |
 | MK-02 | Historial de sesiones | Lista de sesiones con detalle, gráficos y diagnósticos. | Aprobado · implementado en 1.0 | Avance 2 (commit 8e88e67) · mockup-historial.png |
-| MK-03 | Ajustes | Perfil 480p/720p/1080p, slots, intervalo de muestreo y área mínima del detector. | Implementado sin mockup previo | **[COMPLETAR: Pegar captura de la pantalla Ajustes de ORVIX 1.0]** |
+| MK-03 | Ajustes | Perfil 480p/720p/1080p, slots, intervalo de muestreo y área mínima del detector. | Implementado sin mockup previo | [Vista implementada](assets/04-ajustes.png) |
 
 ![MK-01 · Captura en vivo · versión 1.0 del diseño (Avance 2)](assets/mockup-captura.png)
 
@@ -44,7 +40,14 @@ Excepciones: cámara inválida o desconectada (diagnóstico y nueva búsqueda), 
 
 *MK-02 · Historial · versión 1.0 del diseño (Avance 2)*
 
-> Los mockups son el diseño aprobado en el Avance 2. **[COMPLETAR: Recomendado: añadir capturas reales de ORVIX 1.0 (Captura, Historial y Ajustes).]**
+## 4.4 Vistas de ORVIX 1.0
+
+Evidencia obtenida con la fuente sintética en Windows, durante la prueba de cierre.
+
+- [Captura en movimiento](assets/01-captura.png)
+- [Historial de una sesión cerrada](assets/02-historial.png)
+- [Ajustes del siguiente inicio](assets/04-ajustes.png)
+- [Diagnóstico](assets/03-diagnostico.png)
 
 ---
 

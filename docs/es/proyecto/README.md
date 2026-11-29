@@ -12,9 +12,7 @@ Caso, análisis, diseño, desarrollo, pruebas y evidencias
 | Campo | Información |
 |---|---|
 | Cliente / Área | Curso Programación de Interfaces y Dispositivos Periféricos · Universidad Tecnológica del Perú |
-| Product Owner | **[COMPLETAR: Nombre del Product Owner]** |
-| Owner técnico | **[COMPLETAR: Nombre del Owner técnico]** |
-| Responsable del proyecto | Equipo ORVIX: Andre Alexander Alvarado Lira, Jose Eduardo Alvarado Mejia, Javier Gomez Correa |
+| Responsable del proyecto | Equipo ORVIX: Andre Alexander Alvarado Lira, José Eduardo Alvarado Mejía, Javier Gomez Correa |
 | Repositorio | https://github.com/Jeamlake/orvix |
 | Motor de base de datos | SQLite 3 (archivo local telemetry.sqlite3, módulo sqlite3 de Python) |
 | Versión | 1.0 (software ORVIX 1.0.0) |
@@ -35,4 +33,4 @@ Caso, análisis, diseño, desarrollo, pruebas y evidencias
 11. [Stoppers, bugs y soluciones](11-stoppers-bugs-y-soluciones.md)
 12. [Evidencias, conclusiones y cierre](12-evidencias-conclusiones-y-cierre.md)
 
-Versión Word completa: [Documentacion_ORVIX_1.0.docx](Documentacion_ORVIX_1.0.docx). Los campos marcados **[COMPLETAR: …]** están pendientes de asignar por el equipo.
+[Informe final en Word](Documentacion_ORVIX_1.0.docx) · [Reparto y demostración](../entrega-final.md)

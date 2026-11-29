@@ -2,9 +2,6 @@
 
 # 8. Código y documentación por Sprint
 
-> Instrucción  
-> Repita esta ficha para cada Sprint o historia relevante. Registre únicamente las porciones de código que expliquen la lógica implementada, no repositorios completos.
-
 ## 8.1 Ficha del Sprint
 
 | Campo | Detalle |
@@ -22,15 +19,15 @@
 |---|---|---|---|---|
 | COD-01 | src/native/src/capture/continuous_frame_capture.cpp | Adquisición continua, metadatos y FPS de captura. | RF-004, RF-005, RF-015 | #9 · #14 (S1) |
 | COD-02 | src/native/src/ipc/shared_memory_publisher.cpp | Publicación en anillo de 3 slots con seqlock. | RF-006, RF-020 | #21 · fa99425 (S2) |
-| COD-03 | src/python/src/orvix/ipc/shared_memory_reader.py | Lectura estable del frame más reciente sin abrir la cámara. | RF-007, RF-017 | #21 (S2) |
-| COD-04 | src/python/src/orvix/vision/pipeline.py · VisionPipeline.process | Modos RAW, grises, Canny y movimiento; detecciones/min. | RF-011–RF-013, RF-019 | #23 · e0f3fcb (S4) |
-| COD-05 | src/python/src/orvix/metrics/history.py · History | Persistencia de sesiones, muestras y eventos en SQLite. | RF-021, RF-022 | #23 · e0f3fcb (S4) |
-| COD-06 | src/python/src/orvix/ui/capture_controller.py | Control del proceso nativo, cambio de modo en vivo, latencia y FPS de proceso. | RF-014, RF-016, RF-018 | #23 · e0f3fcb (S4) |
+| COD-03 | src/orvix/ipc/shared_memory_reader.py | Lectura estable del frame más reciente sin abrir la cámara. | RF-007, RF-017 | #21 (S2) |
+| COD-04 | src/orvix/vision/pipeline.py · VisionPipeline.process | Modos RAW, grises, Canny y movimiento; detecciones/min. | RF-011–RF-013, RF-019 | #23 · e0f3fcb (S4) |
+| COD-05 | src/orvix/metrics/history.py · History | Persistencia de sesiones, muestras y eventos en SQLite. | RF-021, RF-022 | #23 · e0f3fcb (S4) |
+| COD-06 | src/orvix/ui/capture_controller.py | Control del proceso nativo, cambio de modo en vivo, latencia y FPS de proceso. | RF-014, RF-016, RF-018 | #23 · e0f3fcb (S4) |
 
 **Código relevante**
 
 ```python
-# COD-04 · Detección de movimiento (src/python/src/orvix/vision/pipeline.py)
+# COD-04 · Detección de movimiento (src/orvix/vision/pipeline.py)
 current = cv2.GaussianBlur(gray, (5, 5), 0)
 previous, self.previous_gray = self.previous_gray, current
 difference = cv2.absdiff(previous, current)
